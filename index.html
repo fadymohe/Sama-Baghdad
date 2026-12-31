@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <!-- الصق كود توثيق النطاق من Meta هنا بعد استبدال السطر التالي -->
+    <meta name="facebook-domain-verification" content="ضع_كود_التحقق_هنا" />
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سما بغداد | الموقع الرسمي</title>
+    <style>
+        :root {
+            --primary: #0b3c5d;
+            --accent: #0d9488;
+            --bg: #f8fafc;
+            --card: #ffffff;
+            --text: #1e293b;
+            --muted: #64748b;
+            --border: #e2e8f0;
+        }
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+        }
+        header {
+            background: linear-gradient(135deg, var(--primary) 0%, #0f5278 100%);
+            color: #ffffff;
+            padding: 60px 20px;
+            text-align: center;
+        }
+        header h1 {
+            font-size: 2.1rem;
+            margin-bottom: 10px;
+        }
+        header .subtitle {
+            font-size: 1.05rem;
+            color: #cbd5e1;
+            max-width: 750px;
+            margin: 0 auto 20px;
+        }
+        .badge {
+            display: inline-block;
+            background-color: rgba(13, 148, 136, 0.25);
+            border: 1px solid rgba(255, 255, 255, 0.35);
+            color: #ffffff;
+            padding: 6px 16px;
+            border-radius: 50px;
+            font-size: 0.9rem;
+        }
+        nav {
+            background-color: var(--card);
+            border-bottom: 1px solid var(--border);
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 24px;
+            padding: 14px 20px;
+        }
+        nav a {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 600;
+            font-size: 0.95rem;
+        }
+        nav a:hover {
+            color: var(--accent);
+        }
+        .container {
+            max-width: 1050px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        section {
+            margin-bottom: 50px;
+        }
+        h2 {
+            font-size: 1.55rem;
+            color: var(--primary);
+            margin-bottom: 20px;
+            padding-right: 12px;
+            border-right: 4px solid var(--accent);
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 20px;
+        }
+        .card {
+            background-color: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            padding: 22px;
+            box-shadow: 0 2px 6px rgba(15, 23, 42, 0.04);
+        }
+        .card h3 {
+            color: var(--primary);
+            font-size: 1.1rem;
+            margin-bottom: 8px;
+        }
+        .card p {
+            color: var(--muted);
+            font-size: 0.95rem;
+        }
+        .info-table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: var(--card);
+            border-radius: 10px;
+            overflow: hidden;
+            border: 1px solid var(--border);
+        }
+        .info-table th, .info-table td {
+            padding: 14px 18px;
+            text-align: right;
+            border-bottom: 1px solid var(--border);
+            font-size: 0.96rem;
+        }
+        .info-table th {
+            background-color: #f1f5f9;
+            color: var(--primary);
+            width: 32%;
+            font-weight: 600;
+        }
+        .info-table tr:last-child th,
+        .info-table tr:last-child td {
+            border-bottom: none;
+        }
+        .doc-box {
+            background-color: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            padding: 24px;
+            text-align: center;
+        }
+        .doc-box p {
+            color: var(--muted);
+            margin-bottom: 16px;
+            font-size: 0.95rem;
+        }
+        .doc-box img {
+            max-width: 100%;
+            height: auto;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+        }
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 20px;
+        }
+        footer {
+            background-color: var(--primary);
+            color: #e2e8f0;
+            padding: 36px 20px;
+            text-align: center;
+            font-size: 0.92rem;
+        }
+        footer .legal-name {
+            font-size: 1.08rem;
+            font-weight: 700;
+            color: #ffffff;
+            margin-bottom: 8px;
+        }
+        footer p {
+            margin: 4px 0;
+            color: #cbd5e1;
+        }
+        .footer-links {
+            margin-top: 14px;
+        }
+        .footer-links a {
+            color: #99f6e4;
+            text-decoration: none;
+            margin: 0 10px;
+            font-size: 0.88rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>سما بغداد</h1>
+        <p class="subtitle">
+            شركة مساهمة مصرية متخصصة في امتلاك وإقامة وإدارة الصيدليات، وتجارة وتوزيع وتصدير الأدوية والمستلزمات الطبية ومستحضرات التجميل.
+        </p>
+        <span class="badge">سجل تجاري رقم: 98503 — مكتب سجل تجاري استثمار القاهرة</span>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#about">عن الشركة</a></li>
+            <li><a href="#activities">أنشطة الشركة</a></li>
+            <li><a href="#legal">البيانات القانونية</a></li>
+            <li><a href="#register">السجل التجاري</a></li>
+            <li><a href="#contact">اتصل بنا</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+
+        <section id="about">
+            <h2>نبذة عن الشركة</h2>
+            <div class="card">
+                <p>
+                    تُعد <strong>سما بغداد</strong> شركة مساهمة مصرية خاضعة لأحكام القانون رقم 159 لسنة 1981 ولائحته التنفيذية، تعمل في قطاع الرعاية الصحية والخدمات الصيدلانية في جمهورية مصر العربية، وتلتزم بأعلى معايير الجودة واللوائح المنظمة لتداول الأدوية والمستلزمات الطبية.
+                </p>
+            </div>
+        </section>
+
+        <section id="activities">
+            <h2>مجالات العمل وأغراض الشركة</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>امتلاك وإدارة الصيدليات</h3>
+                    <p>امتلاك وإقامة وإدارة وتشغيل فروع الصيدليات وتقديم الخدمات الصيدلانية وفق الضوابط القانونية.</p>
+                </div>
+                <div class="card">
+                    <h3>تجارة وتوزيع الأدوية</h3>
+                    <p>بيع وتجارة وتوزيع الأدوية والمستلزمات الطبية ومستحضرات التجميل بكافة أنواعها.</p>
+                </div>
+                <div class="card">
+                    <h3>التصدير والاتجار</h3>
+                    <p>التصدير لجميع الأدوية والمستلزمات الطبية ومستحضرات التجميل والكيماويات والاتجار فيها.</p>
+                </div>
+                <div class="card">
+                    <h3>التصنيع لدى الغير</h3>
+                    <p>التصنيع لدى الغير مع مراعاة أحكام القوانين واللوائح والقرارات السارية والتراخيص اللازمة.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="legal">
+            <h2>البيانات القانونية الرسمية</h2>
+            <table class="info-table">
+                <tr>
+                    <th>الاسم القانوني للشركة</th>
+                    <td>سما بغداد</td>
+                </tr>
+                <tr>
+                    <th>الشكل القانوني</th>
+                    <td>شركة مساهمة مصرية (قانون 159 لسنة 1981)</td>
+                </tr>
+                <tr>
+                    <th>رقم القيد في السجل التجاري</th>
+                    <td>98503 — مكتب سجل تجاري استثمار القاهرة</td>
+                </tr>
+                <tr>
+                    <th>مدة الشركة وصلاحية القيد</th>
+                    <td>25 سنة تبدأ من 02/11/2016 وحتى 01/11/2041</td>
+                </tr>
+                <tr>
+                    <th>عنوان المركز الرئيسي</th>
+                    <td>23 شارع جامعة الدول - العجوزة - الجيزة - مصر</td>
+                </tr>
+                <tr>
+                    <th>الرمز البريدي</th>
+                    <td>12655</td>
+                </tr>
+            </table>
+        </section>
+
+        <section id="register">
+            <h2>صورة مستخرج السجل التجاري</h2>
+            <div class="doc-box">
+                <p>مستخرج رسمي من السجل التجاري رقم <strong>98503</strong> صادر عن وزارة التموين والتجارة الداخلية — مكتب سجل تجاري استثمار القاهرة.</p>
+                <a href="commercial-register%201.jpeg" target="_blank" title="اضغط لفتح الصورة بالحجم الكامل">
+                    <img src="commercial-register%201.jpeg" alt="مستخرج السجل التجاري لشركة سما بغداد رقم 98503">
+                </a>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>بيانات التواصل</h2>
+            <div class="contact-grid">
+                <div class="card">
+                    <h3>المقر الرئيسي</h3>
+                    <p>23 شارع جامعة الدول - العجوزة - الجيزة - 12655 - جمهورية مصر العربية</p>
+                </div>
+                <div class="card">
+                    <h3>الهاتف</h3>
+                    <!-- عدّل رقم الهاتف هنا ليكون نفس الرقم المدخل في Meta -->
+                    <p dir="ltr" style="text-align: right;">+20 115 058 3501</p>
+                </div>
+                <div class="card">
+                    <h3>البريد الإلكتروني</h3>
+                    <!-- عدّل البريد الإلكتروني هنا ليطابق الدومين الجديد -->
+                    <p dir="ltr" style="text-align: right;">info@yourdomain.com</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p class="legal-name">سما بغداد</p>
+        <p>23 شارع جامعة الدول - العجوزة - الجيزة - 12655 - مصر</p>
+        <p>سجل تجاري رقم: 98503 | جميع الحقوق محفوظة &copy; 2026</p>
+        <div class="footer-links">
+            <a href="#legal">البيانات القانونية</a> |
+            <a href="#register">السجل التجاري</a> |
+            <a href="#contact">اتصل بنا</a>
+        </div>
+    </footer>
+
+</body>
+</html>
